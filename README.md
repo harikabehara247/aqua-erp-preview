@@ -31,10 +31,34 @@ The dashboard figures shown below are illustrative. Full accounts, HR, inventory
 - Consistent module colors, responsive layouts, searchable navigation and structured multi-step entry forms.
 - Backend unit tests use a fake database; deployment requires a reachable, separately configured database.
 
+## Screens
+
+### Sign-in and landing
+![Aqua ERP landing and sign-in](01-landing-sign-in.png)
+
+### Operational dashboard — sample data
+![Dashboard](02-dashboard.png)
+
+### Purchase booking list
+![Purchase booking list](03-purchase-booking-list.png)
+
+### Raw material arrival — multi-step entry
+![New arrival form](04-entry-form.png)
+
+### Search across screens
+![Screen search](05-screen-search.png)
+
+### Mobile experience
+
+| Sign-in | Dashboard |
+| --- | --- |
+| ![Mobile sign-in](06-landing-phone.png) | ![Mobile dashboard](07-dashboard-phone.png) |
+
+## Demonstration
+
+Contact the portfolio owner to arrange an authorized walkthrough. No production credentials, customer data, or database exports are included in this showcase.
+
 
 ## Verification
 
-- Backend: 168 unit tests passed on Python 3.12.
-- Frontend: production compilation succeeded in CI mode; dependency and tooling notices were present.
-
-Screenshots are being added. An authorized demonstration is available to arrange privately.
+Backend: 168 unit tests passed on Python 3.12. Frontend: CI-mode production compilation succeeded; dependency and tooling notices were present.
