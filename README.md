@@ -2,7 +2,7 @@
 
 A multi-company enterprise resource planning application for seafood processing and export operations, covering the journey from raw material purchase to production, cold storage and sales.
 
-**Portfolio preview:** approved design screenshots use sample data. This public repository is a product overview, not the production source repository or a live transaction system. An authorized demonstration can be arranged privately.
+**Portfolio preview:** approved design screenshots use sample data. This public repository contains an original-screen portfolio demo, not the production source repository or a live transaction system. The full backend remains private.
 
 ## Workflow
 
@@ -56,7 +56,9 @@ The dashboard figures shown below are illustrative. Full accounts, HR, inventory
 
 ## Demonstration
 
-Contact the portfolio owner to arrange an authorized walkthrough. No production credentials, customer data, or database exports are included in this showcase.
+The browser-only React demonstration is deployed through GitHub Pages. Demo entry: `demo` / `aqua-demo` (public access values, not real authentication). It includes six selected modules, sample lists, search/filtering, and locally editable bookings. All data is fictional; other writes are disabled. No production database, credentials, or customer data are included.
+
+Deployment target: https://harikabehara247.github.io/aqua-erp-preview/ (available once the Pages workflow succeeds).
 
 
 ## Verification
