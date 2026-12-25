@@ -1,0 +1,62 @@
+/* App-wide React adjustments. The legacy Bootstrap 4 CSS loads from /public/legacy/*.css (see public/index.html);
+   the Aqua design layer (src/theme/aqua-theme.css) restyles it. Screen-specific helpers live here. */
+#root { min-height: 100vh; }
+.erp-alert-inline { font-size: 13px; padding: 0.5rem 0.75rem; margin-bottom: 0.75rem; }
+.erp-table-wrap { overflow: auto; max-height: 600px; min-height: 120px; }
+.erp-table-wrap table { margin-bottom: 0; }
+.erp-table-wrap thead th { position: sticky; top: 0; background: #f8f9fa; z-index: 1; }
+.erp-required { color: red; }
+.erp-select { position: relative; }
+.erp-select-menu { position: absolute; z-index: 1050; left: 0; right: 0; max-height: 240px; overflow: auto; background: #fff;
+  border: 1px solid #ced4da; border-top: 0; box-shadow: 0 4px 10px rgba(0,0,0,.08); font-size: 13px; }
+.erp-select-menu div { padding: 4px 10px; cursor: pointer; }
+.erp-select-menu div:hover, .erp-select-menu div.active { background: #5664d2; color: #fff; }
+.erp-modal-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,.5); z-index: 1040; }
+.erp-modal { position: fixed; inset: 0; z-index: 1050; display: flex; align-items: flex-start; justify-content: center; padding-top: 4rem; overflow: auto; }
+.erp-modal .modal-content { max-width: 900px; width: 95%; background: #fff; border-radius: 10px; box-shadow: 0 20px 60px rgba(0,0,0,.25); }
+.topnav .navbar-nav .nav-item.show > .dropdown-menu { display: block; }
+.topnav .dropdown-item.active-link { color: #5664d2; font-weight: 600; }
+.erp-form-error { border-color: #ff3d60 !important; }
+.erp-spinner { display: inline-block; width: 1rem; height: 1rem; border: 2px solid #ccc; border-top-color: #5664d2; border-radius: 50%; animation: erp-spin .7s linear infinite; }
+@keyframes erp-spin { to { transform: rotate(360deg); } }
+.erp-grand { font-weight: 600; font-size: 16px; }
+.erp-login-error { margin-top: 1rem; }
+
+/* ---- Sign-in page ---- */
+.aq-auth-bg { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 2rem 1rem; background: #F4F6F9;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif; }
+.aq-auth-card { background: #fff; border: 1px solid #E4E7EC; border-radius: 14px; box-shadow: 0 12px 32px rgba(16,24,40,.08); padding: 2.25rem 2rem; width: 100%; max-width: 420px; }
+.aq-auth-brand { display: flex; align-items: center; justify-content: center; gap: .6rem; margin-bottom: 1.25rem; }
+.aq-auth-title { font-size: 22px; font-weight: 700; color: #101828; text-align: center; margin: 0 0 .25rem; }
+.aq-auth-sub { color: #667085; text-align: center; font-size: 13.5px; margin-bottom: 1.25rem; }
+.aq-auth-label { display: block; font-size: 13px; font-weight: 600; color: #344054; margin: .75rem 0 .35rem; }
+.aq-auth-input-wrap { position: relative; }
+.aq-auth-input-wrap > svg { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: #667085; }
+.aq-auth-input { width: 100%; border: 1px solid #D0D5DD; background: #fff; border-radius: 8px; padding: .65rem 2.4rem .65rem 2.4rem; font-size: 14px; color: #101828; outline: none; }
+.aq-auth-input:focus { border-color: var(--brand-primary, #0B4F6C); box-shadow: 0 0 0 3px rgba(11,79,108,.15); }
+.aq-auth-eye { position: absolute; right: 8px; top: 50%; transform: translateY(-50%); border: 0; background: transparent; color: #667085; padding: 4px; display: inline-flex; }
+.aq-auth-btn { border: 0; border-radius: 8px; padding: .7rem 1rem; color: #fff; font-weight: 600; font-size: 14px; background: var(--brand-primary, #0B4F6C); margin-top: 1rem; }
+.aq-auth-btn:hover { filter: brightness(1.08); } .aq-auth-btn:disabled { opacity: .6; }
+.aq-auth-foot { text-align: center; font-size: 12px; color: #98A2B3; margin-top: 1.25rem; }
+
+/* ---- Landing (sign-in) page: welcome panel + sign-in card ---- */
+.aq-landing { min-height: 100vh; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(380px, 1fr); background: #F4F6F9;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif; }
+.aq-landing-hero { background: linear-gradient(160deg, var(--brand-primary, #0B4F6C) 0%, #08384D 100%); color: #fff; padding: 48px 56px; display: flex; flex-direction: column; gap: 22px; }
+.aq-landing-hero .aq-auth-brand { justify-content: flex-start; margin: 0; }
+.aq-landing-hero h1 { font-size: 34px; line-height: 1.2; font-weight: 700; letter-spacing: -0.5px; margin: 24px 0 0; max-width: 560px; color: #fff; }
+.aq-landing-hero p { font-size: 15.5px; line-height: 1.6; color: rgba(255,255,255,.82); max-width: 560px; margin: 0; }
+.aq-landing-flow { list-style: none; padding: 0; margin: 4px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.aq-landing-flow li { display: inline-flex; align-items: center; gap: 8px; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.18); border-radius: 999px; padding: 6px 12px 6px 6px; font-size: 13px; font-weight: 500; }
+.aq-landing-flow li span { width: 22px; height: 22px; border-radius: 50%; background: #fff; color: var(--brand-primary, #0B4F6C); display: inline-flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; }
+.aq-landing-mods { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; max-width: 600px; margin-top: 8px; }
+.aq-landing-mod { display: flex; align-items: center; gap: 10px; background: #fff; color: #101828; border-radius: 10px; padding: 10px 12px; font-size: 13.5px; font-weight: 600; }
+.aq-landing-mod span { width: 32px; height: 32px; border-radius: 8px; display: inline-flex; align-items: center; justify-content: center; flex: none; }
+.aq-landing-foot { margin-top: auto; font-size: 12.5px; color: rgba(255,255,255,.6); }
+.aq-landing-side { display: flex; align-items: center; justify-content: center; padding: 2rem 1.25rem; }
+@media (max-width: 960px) {
+  .aq-landing { grid-template-columns: 1fr; }
+  .aq-landing-hero { padding: 28px 22px; gap: 14px; }
+  .aq-landing-hero h1 { font-size: 24px; margin-top: 8px; }
+  .aq-landing-mods, .aq-landing-foot { display: none; }
+}
